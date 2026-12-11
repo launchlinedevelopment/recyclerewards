@@ -1,0 +1,3 @@
+# RecycleRewards
+
+DECA prototype. Run `npm install` then `npm run dev`. Open `/demo` to test fictional student QR generation, station scanning (camera or pasted code), simulated disposal, point updates and reward approval. Browser tabs on the same origin synchronize using localStorage. This demo is not a secure production system and cannot be used with actual student data. Production portals intentionally remain disabled pending authentication and database implementation. Import the repository into Vercel using the Next.js preset. A build and camera test are still required. No offline asset caching is implemented.
